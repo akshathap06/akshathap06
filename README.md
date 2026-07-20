@@ -2,7 +2,9 @@
 
 **Software engineer building AI agents, quantitative systems, and real-time products.**
 
-I'm a Computer Science and Applied Mathematics student focused on software that connects intelligent models to real operational workflows. My work spans agentic AI, data-intensive services, full-stack products, and C++20 systems research.
+I'm pursuing Computer Science and Applied Mathematics at Florida State University, with an Economics minor. I build software that connects intelligent models to real operational workflows—from aerospace mission-support automation and enterprise IoT agents to quantitative research tools, real-time products, and C++20 systems experiments.
+
+My strongest work sits at the boundary between software and operations: understanding a complex environment, building the integration or product it needs, and making the result observable, explainable, and safe to use.
 
 [Portfolio](https://akshathap06.github.io/) · [LinkedIn](https://www.linkedin.com/in/akshat-thapliyal-64b875279) · [Email](mailto:Akshathapliyal27@gmail.com)
 
@@ -42,4 +44,3 @@ Expo and React Native ride-sharing prototype exploring Supabase-backed authentic
 
 - LinkedIn: [Akshat Thapliyal](https://www.linkedin.com/in/akshat-thapliyal-64b875279)
 - Email: [Akshathapliyal27@gmail.com](mailto:Akshathapliyal27@gmail.com)
-
