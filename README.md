@@ -9,7 +9,7 @@ B.S. Computer Science + B.S. Applied Mathematics, Florida State University (GPA 
 
 ## Experience
 
-**Software Engineering Intern · ASRC Federal (U.S. Space Force launch support)** · *Summer 2026*  
+**Software Engineering Intern · ASRC Federal (U.S. Space Force/ Space X Starship launch support)** · *Summer 2026*  
 Built an AWS DataSync pipeline that automated 250+ GB of mission-critical data transfers and cut migration time 65%, plus a multithreaded C++ benchmarking tool that raised data throughput 32%.
 
 **Data Science Intern · Johnson & Johnson** · *Spring 2026*  
