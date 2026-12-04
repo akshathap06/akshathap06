@@ -9,33 +9,33 @@ B.S. Computer Science + B.S. Applied Mathematics, Florida State University (GPA 
 
 ## Experience
 
-**Software Engineering Intern · ASRC Federal (U.S. Space Force/ Space X Starship launch support)** · *Summer 2026*  
-Built an AWS DataSync pipeline that automated 250+ GB of mission-critical data transfers and cut migration time 65%, plus a multithreaded C++ benchmarking tool that raised data throughput 32%.
+**Software Engineering Intern · ASRC (U.S. Space Force, SpaceX Starship Mission Support)** · *Jun – Aug 2026*  
+Cut data migration time 65% across 250+ GB with an AWS DataSync-to-S3 pipeline, raised file-transfer throughput 32% with a multithreaded C++ benchmark across 24 workload configurations, and eliminated 40 hours/month of manual work with Python form automation (85% faster processing).
 
-**Data Science Intern · Johnson & Johnson** · *Spring 2026*  
-Optimized Python/SQL ETL pipelines over 50K+ healthcare records across 12 regions (35% lower latency) and built a telehealth app that cut patient wait times 40% for 1,200+ patients.
+**Data Science Intern · Johnson & Johnson** · *Jan – Apr 2026*  
+Reduced patient wait time 40% for 1,200+ telehealth patients with async REST scheduling, cut ETL latency 35% over 50K+ healthcare records from 12 regions, and improved early risk detection 22% across 800+ patients with a real-time telemetry pipeline.
 
-**Data Science Intern · Sorba AI** · *Summer 2025*  
-Built LLM agents with FastAPI and Model Context Protocol (MCP) that automate 15+ diagnostic workflows for Coca-Cola and Johnson & Johnson, and a 2,000+ events/sec MQTT telemetry pipeline that reduced equipment downtime 22%.
+**Data Science Intern · Sorba AI** · *May – Aug 2025*  
+Built LLM agents with FastAPI and Model Context Protocol (MCP) that automate 15+ diagnostic workflows for Coca-Cola and Johnson & Johnson, sustained 2,000+ events/sec of MQTT telemetry, and cut P99 latency 38% (+45% throughput) by moving hot paths to C++ via pybind11.
 
-**Founder & Software Engineer · [MusiStash](https://musistash.com/)** · *2022 – Present*  
-Full-stack AI music analytics platform with 5.5K+ users, scoring 50K+ artists from 1M+ acoustic and behavioral data points.
+**Founder & Software Engineer · [MusiStash](https://musistash.com/)** · *Mar 2022 – Present*  
+Artist intelligence platform with 5.5K+ users and 900+ daily visits, scoring 50K+ artists from 1M+ data points; cut data acquisition latency 42% across 5+ music APIs.
 
 ## Featured projects
 
 | Project | Highlights | Stack |
 | --- | --- | --- |
-| **[Low-Latency Data Engine](https://github.com/akshathap06/Low-Latency-Trading-Simulator)** | 4-stage market-data → strategy → execution → P&L pipeline on lock-free SPSC ring buffers. 5M+ events/sec at 250 ns median latency, sub-microsecond P99, benchmarked across 32 workload configurations | C++20, atomics, CMake, CI |
+| **[Low-Latency Data Engine](https://github.com/akshathap06/Low-Latency-Trading-Simulator)** | 4-stage market-data → strategy → execution → P&L pipeline on lock-free SPSC ring buffers. 5M+ events/sec at 250 ns median latency, 10M+ events with sub-microsecond P99, benchmarked across 32 workload configurations and a 1M-message ordering test in CI | C++20, atomics, CMake, CI |
 | **[Robinhood Trading Engine](https://github.com/akshathap06/RobinhoodTradingEngine)** | Multi-agent AI trading desk: 5 specialist LLM agents and a portfolio-manager agent, a nightly-retrained LightGBM model, and a deterministic risk guard covered by 14 unit tests in CI | Python, FastAPI, LightGBM, MCP, React |
 | **[MusiStash](https://github.com/akshathap06/MusiStash_WEBSITE)** | Artist intelligence platform: FastAPI gateway with Redis caching in front of a C++20 audio-analysis service, plus async ingestion from 5+ music APIs | React, TypeScript, FastAPI, C++20, PostgreSQL, Redis |
-| **[PickUp](https://github.com/akshathap06/Pickup)** | Real-time ride-sharing app with WebSocket sync and race-free matching: an atomic PostgreSQL function guarantees exactly one driver per ride | React Native, TypeScript, Supabase, PostgreSQL |
+| **[PickUp](https://github.com/akshathap06/Pickup)** | Ride-sharing app: an atomic PostgreSQL function guarantees exactly one driver per ride, a trigger enforces a 6-state ride lifecycle, and fares are priced server-side by a Deno Edge Function on Mapbox routes | React Native, TypeScript, Supabase, PostgreSQL |
 | **[MusiStash Mobile](https://github.com/akshathap06/MusiStash-Mobile_dev)** | iOS app with 41 screens, including a Robinhood-style paper-trading portfolio with a scrubbable chart | React Native, Expo, TypeScript, Supabase |
 | **[Stock Research Dashboard](https://github.com/akshathap06/Stock_Research)** | Research tool combining live prices, risk metrics, news, and LLM summaries | Python, Streamlit, pandas, OpenAI |
 
 ## Technical skills
 
-**Languages:** Python · C/C++ · TypeScript · JavaScript · SQL  
-**Systems & backend:** FastAPI · Node.js · Spring · PostgreSQL · Redis · Kafka · REST · WebSockets  
-**Cloud & DevOps:** AWS · GCP · Docker · Kubernetes · Jenkins · GitHub Actions · Datadog · Linux  
+**Languages:** Python · C/C++ · TypeScript · JavaScript · SQL · Bash  
+**Systems & backend:** FastAPI · Node.js · Spring · REST · WebSockets · Kafka · multithreading · lock-free data structures · PostgreSQL · Redis · Supabase  
+**Cloud & DevOps:** AWS (S3, DataSync) · GCP · Docker · Kubernetes · Jenkins · GitHub Actions · Datadog · Linux · CMake  
 **AI / ML:** LLM agents · MCP · scikit-learn · XGBoost · LightGBM · pandas · NumPy  
-**Frontend & mobile:** React · React Native / Expo · Tailwind
+**Frontend & mobile:** React · React Native (Expo) · Tailwind
