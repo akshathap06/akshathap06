@@ -1,6 +1,6 @@
 # Akshat Thapliyal
 
-**Software engineer building low-latency systems, data pipelines, and production AI agents.**  
+**Software engineer building low-latency systems, crash-safe distributed systems, and production AI agents.**  
 B.S. Computer Science + B.S. Applied Mathematics, Florida State University (GPA 3.8) · Active DoD Security Clearance · Open to Summer 2027 internships
 
 [Portfolio](https://akshathap06.github.io/) · [LinkedIn](https://www.linkedin.com/in/akshat-thapliyal-64b875279/) · [MusiStash](https://musistash.com/) · [Email](mailto:Akshathapliyal27@gmail.com)
@@ -25,8 +25,8 @@ Artist intelligence platform with 5.5K+ users and 900+ daily visits, scoring 50K
 
 | Project | Highlights | Stack |
 | --- | --- | --- |
+| **[Ledgerline](https://github.com/akshathap06/ledgerline)** · [chaos lab](https://akshathap06.github.io/ledgerline/) | Double-entry payments ledger that moves money exactly once: a crash-safe saga (hold → FX quote over gRPC → capture → settle) with idempotency keys per step, Postgres-enforced invariants, a Debezium outbox and a Kafka Streams reconciler. CI kills containers and Kubernetes pods mid-flight: 0¢ lost across 952 payments; 419 transfers/s at p99 244 ms | Java 21, Spring Boot 4, PostgreSQL, Kafka Streams, Debezium, gRPC, Kubernetes, Terraform |
 | **[Low-Latency Data Engine](https://github.com/akshathap06/Low-Latency-Trading-Simulator)** | 4-stage market-data → strategy → execution → P&L pipeline on lock-free SPSC ring buffers. 5M+ events/sec at 250 ns median latency, 10M+ events with sub-microsecond P99, benchmarked across 32 workload configurations and a 1M-message ordering test in CI | C++20, atomics, CMake, CI |
-| **[Robinhood Trading Engine](https://github.com/akshathap06/RobinhoodTradingEngine)** | Multi-agent AI trading desk: 5 specialist LLM agents and a portfolio-manager agent, a nightly-retrained LightGBM model, and a deterministic risk guard covered by 14 unit tests in CI | Python, FastAPI, LightGBM, MCP, React |
 | **[MusiStash](https://github.com/akshathap06/MusiStash_WEBSITE)** | Artist intelligence platform: FastAPI gateway with Redis caching in front of a C++20 audio-analysis service, plus async ingestion from 5+ music APIs | React, TypeScript, FastAPI, C++20, PostgreSQL, Redis |
 | **[PickUp](https://github.com/akshathap06/Pickup)** | Ride-sharing app: an atomic PostgreSQL function guarantees exactly one driver per ride, a trigger enforces a 6-state ride lifecycle, and fares are priced server-side by a Deno Edge Function on Mapbox routes | React Native, TypeScript, Supabase, PostgreSQL |
 | **[MusiStash Mobile](https://github.com/akshathap06/MusiStash-Mobile_dev)** | iOS app with 41 screens, including a Robinhood-style paper-trading portfolio with a scrubbable chart | React Native, Expo, TypeScript, Supabase |
@@ -34,8 +34,8 @@ Artist intelligence platform with 5.5K+ users and 900+ daily visits, scoring 50K
 
 ## Technical skills
 
-**Languages:** Python · C/C++ · TypeScript · JavaScript · SQL · Bash  
-**Systems & backend:** FastAPI · Node.js · Spring · REST · WebSockets · Kafka · multithreading · lock-free data structures · PostgreSQL · Redis · Supabase  
-**Cloud & DevOps:** AWS (S3, DataSync) · GCP · Docker · Kubernetes · Jenkins · GitHub Actions · Datadog · Linux · CMake  
+**Languages:** Java · Python · C/C++ · TypeScript · JavaScript · SQL · Bash  
+**Systems & backend:** Spring Boot · gRPC · Kafka Streams · Debezium (CDC) · FastAPI · Node.js · REST · WebSockets · Kafka · multithreading · lock-free data structures · PostgreSQL · Redis · Supabase  
+**Cloud & DevOps:** AWS (S3, DataSync) · GCP · Docker · Kubernetes · Helm · Terraform · Prometheus/Grafana · Jenkins · GitHub Actions · Datadog · Linux · CMake  
 **AI / ML:** LLM agents · MCP · scikit-learn · XGBoost · LightGBM · pandas · NumPy  
 **Frontend & mobile:** React · React Native (Expo) · Tailwind
